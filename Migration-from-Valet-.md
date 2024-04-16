@@ -1,0 +1,29 @@
+This documentation is required for any user currently using [Valet+ 2.x](https://github.com/weprovide/valet-plus).
+
+Let's taste the recipes, the sequence of following commands need to be followed
+
+```shell
+brew update
+sudo chown -Rf "$USER":admin $(brew --prefix)/Cellar/
+brew cleanup —prune=all
+
+brew uninstall --ignore-dependencies libyaml
+
+valet uninstall
+
+# if services is hanging/stuck during uninstallation
+# manually stop the service with brew services stop <service_name>
+
+brew uninstall --force php php@7.4 php@8.1 php@8.2 yaml@7.4 yaml@8.1 yaml@8.2 yaml@8.3 xdebug@7.4 xdebug@8.1 apcu@7.4 apcu@8.1 apcu@8.2 apcu@8.3 composer
+rm -rf /opt/homebrew/etc/php
+
+# Install Composer
+curl -L https://getcomposer.org/installer > composer-setup.php
+php composer-setup.php
+mv composer.phar $(brew --prefix)/bin/composer
+php composer-setup.php --1
+mv composer.phar $(brew --prefix)/bin/composer-v1
+php -r "unlink('composer-setup.php');"
+
+# reload the shell with omz reload if using oh-my-zsh or source ~/.zshrc
+```
