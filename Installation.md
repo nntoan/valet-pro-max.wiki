@@ -30,7 +30,7 @@ brew services restart php@8.1
 
 Install Valet **Pro Max** with composer:
 ```shell
-composer global require nntoan/valet-pro-max
+composer global require nntoan/valet-pro-max:1.x-dev
 ```
 
 Finally, you may execute the Valet **Pro Max** `install` command. This will configure and install Valet **Pro Max**, Nginx, DnsMasq, [Mailhog](https://github.com/nntoan/valet-pro-max/wiki/Mailhog) and other
