@@ -14,8 +14,12 @@ valet uninstall
 # if services is hanging/stuck during uninstallation
 # manually stop the service with brew services stop <service_name>
 
-brew uninstall --force php php@7.4 php@8.1 php@8.2 yaml@7.4 yaml@8.1 yaml@8.2 yaml@8.3 xdebug@7.4 xdebug@8.1 apcu@7.4 apcu@8.1 apcu@8.2 apcu@8.3 composer
+brew uninstall --force php php@7.4 php@8.1 php@8.2 yaml@7.4 yaml@8.1 yaml@8.2 yaml@8.3 xdebug@7.4 xdebug@8.1 apcu@7.4 apcu@8.1 apcu@8.2 apcu@8.3 composer redis opensearch opensearch@1 elasticsearch-full
+
 rm -rf /opt/homebrew/etc/php
+rm -rf /opt/homebrew/etc/opensearch
+rm -rf /opt/homebrew/etc/elasticsearch
+rm -rf /opt/homebrew/etc/redis*.conf
 
 # Install Composer
 curl -L https://getcomposer.org/installer > composer-setup.php
