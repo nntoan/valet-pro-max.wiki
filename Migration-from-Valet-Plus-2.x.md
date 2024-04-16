@@ -17,7 +17,7 @@ valet uninstall
 
 composer global remove weprovide/valet-plus
 
-brew uninstall --force php php@7.4 php@8.1 php@8.2 yaml@7.4 yaml@8.1 yaml@8.2 yaml@8.3 xdebug@7.4 xdebug@8.1 apcu@7.4 apcu@8.1 apcu@8.2 apcu@8.3 composer redis opensearch opensearch@1 elasticsearch-full
+brew uninstall --force php php@7.4 php@8.1 php@8.2 yaml@7.4 yaml@8.1 yaml@8.2 yaml@8.3 xdebug@7.4 xdebug@8.1 apcu@7.4 apcu@8.1 apcu@8.2 apcu@8.3 composer redis opensearch opensearch@1 elasticsearch-full mailhog
 
 rm -rf /opt/homebrew/etc/php
 rm -rf /opt/homebrew/etc/opensearch
