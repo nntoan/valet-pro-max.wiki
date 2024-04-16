@@ -5,7 +5,7 @@ Let's taste the recipes, the sequence of following commands need to be followed
 ```shell
 brew update
 sudo chown -Rf "$USER":admin $(brew --prefix)/Cellar/
-brew cleanup —prune=all
+brew cleanup --prune=all
 
 brew uninstall --ignore-dependencies libyaml
 
