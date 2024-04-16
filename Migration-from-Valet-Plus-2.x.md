@@ -21,6 +21,11 @@ rm -rf /opt/homebrew/etc/opensearch
 rm -rf /opt/homebrew/etc/elasticsearch
 rm -rf /opt/homebrew/etc/redis*.conf
 
+# Install PHP
+brew tap shivammathur/php
+brew install shivammathur/php/php@8.1
+brew link php@8.1 --force
+
 # Install Composer
 curl -L https://getcomposer.org/installer > composer-setup.php
 php composer-setup.php
@@ -31,7 +36,11 @@ php -r "unlink('composer-setup.php');"
 
 # reload the shell with omz reload if using oh-my-zsh or source ~/.zshrc
 
-# After composer is installed correctly, follow the installation instruction of Valet Pro Max here: 
+# Install Valet Pro Max
+composer global require nntoan/valet-pro-max:1.x-dev
+valet-pro install
+
+# For more information, please check follow documentation: 
 # https://github.com/nntoan/valet-pro-max/wiki/Installation
 ```
 
