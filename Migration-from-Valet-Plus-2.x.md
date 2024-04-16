@@ -40,7 +40,7 @@ php -r "unlink('composer-setup.php');"
 composer global require nntoan/valet-pro-max:1.x-dev
 valet-pro install
 
-# For more information, please check follow documentation: 
+# For more information and other installation options, check this documentation: 
 # https://github.com/nntoan/valet-pro-max/wiki/Installation
 ```
 
