@@ -10,6 +10,7 @@ brew cleanup --prune=all
 brew uninstall --ignore-dependencies libyaml
 
 valet uninstall
+composer global require weprovide/valet-plus
 
 # if services is hanging/stuck during uninstallation
 # manually stop the service with brew services stop <service_name>
