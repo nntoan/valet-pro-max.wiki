@@ -27,3 +27,9 @@ php -r "unlink('composer-setup.php');"
 
 # reload the shell with omz reload if using oh-my-zsh or source ~/.zshrc
 ```
+
+> ℹ️ Stop service(s) manually if it's stuck during `valet uninstall`.
+>
+> Screenshot below demonstrate how we handle it
+
+![Screen Shot 2024-04-16 at 09 16 46](https://github.com/nntoan/valet-pro-max/assets/3891429/4ed0cb40-097a-45cd-bb7c-b06a6d3df96d)
