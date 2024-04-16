@@ -8,11 +8,11 @@ Isolation is a major feature introduced since Laravel Valet 3.0, which introduce
 cd path/to/app
  
 # Isolate the current project
-valet isolate php@7.4
+valet-pro isolate php@7.4
  
 # Isolate a site by name
 # This command will also install the PHP version
 # if it's not already installed.
-valet isolate --site=example php@8.1
+valet-pro isolate --site=example php@8.1
 ```
 
