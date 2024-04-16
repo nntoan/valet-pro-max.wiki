@@ -26,6 +26,9 @@ mv composer.phar $(brew --prefix)/bin/composer-v1
 php -r "unlink('composer-setup.php');"
 
 # reload the shell with omz reload if using oh-my-zsh or source ~/.zshrc
+
+# After composer is installed correctly, follow the installation instruction of Valet Pro Max here: 
+# https://github.com/nntoan/valet-pro-max/wiki/Installation
 ```
 
 > ℹ️ Stop service(s) manually if it's stuck during `valet uninstall`.
